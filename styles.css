@@ -1,0 +1,52 @@
+body , h1, h2, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+code {
+    background-color: gainsboro;
+    color: red;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.site-header {
+    background-color: aqua;
+    border-radius: 10px 10px 0 0;
+    padding: 12px 12px 0 12px;
+}
+
+.wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.site-main {
+    padding: 12px;
+    background-color: bisque;
+    border-radius: 0 0 10px 10px;
+}
+
+.site-links {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-link {
+    background-color: darkcyan;
+    padding: 4px 12px;
+    color: azure;
+    text-decoration: none;
+    display: inline-block;   
+}
+
+.nav-link:hover {
+    background-color: cadetblue;
+}
+
+.current-page, .current-page:hover {
+    background-color: bisque;
+    color: aqua;
+    cursor: pointer;
+}
